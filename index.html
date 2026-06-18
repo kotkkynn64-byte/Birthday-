@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aye Mya Mya Hnin Si Tun ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Segoe UI,sans-serif;
+background:linear-gradient(135deg,#ffd6e7,#ffc0cb,#ffe4ef);
+overflow-x:hidden;color:#fff
+}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+h1{font-size:4rem;text-shadow:0 0 20px #ff4fa3}
+.subtitle{font-size:1.5rem;margin:15px 0}
+.btn{padding:15px 30px;border:none;border-radius:40px;background:#ff4fa3;color:white;cursor:pointer}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;padding:40px}
+.gallery img{width:100%;border-radius:20px}
+.card{background:rgba(255,255,255,.15);backdrop-filter:blur(10px);padding:25px;border-radius:25px;margin:20px}
+.letter{max-width:900px;margin:auto}
+#countdown{font-size:2rem;margin:20px}
+.heart{position:fixed;top:-20px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<h1>🌷 Happy Birthday 🌷</h1>
+<h2>အေးမြမြနှင်းဆီထွန်း ❤️</h2>
+<p class="subtitle">18 August • 19 Years Old</p>
+<div id="countdown"></div>
+<button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">Open My Heart 💌</button>
+</section>
+
+<div class="card letter" id="letter">
+<h2>To My Love 💖</h2>
+<p>
+Happy Birthday ❤️<br><br>
+မင်းနဲ့တွေ့ခဲ့ရတာ ငါ့ဘဝရဲ့ အကောင်းဆုံးအမှတ်တရပါ။<br>
+ပျော်ရွှင်တဲ့အချိန်တွေ၊ ဝမ်းနည်းတဲ့အချိန်တွေမှာပါ
+အမြဲရှိပေးခဲ့တဲ့အတွက် ကျေးဇူးတင်ပါတယ်။<br><br>
+မင်းရဲ့အပြုံးလေးက ငါ့နေ့ရက်တွေကို လင်းစေတယ်။<br>
+မင်းရဲ့အသံလေးက ငါ့စိတ်ကို အေးချမ်းစေတယ်။<br><br>
+ဒီမွေးနေ့ကစပြီး မင်းဆန္ဒရှိသမျှအရာတွေ ပြည့်စုံပါစေ။<br>
+အမြဲကျန်းမာပြီး ပျော်ရွှင်ပါစေ။<br><br>
+I Love You Forever 💕
+</p>
+</div>
+
+<section class="gallery">
+<img src="photo1.jpg" alt="Photo 1">
+<img src="photo2.jpg" alt="Photo 2">
+<img src="photo3.jpg" alt="Photo 3">
+</section>
+
+<audio controls style="display:block;margin:20px auto">
+<source src="rewrite-the-stars.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const target=new Date("August 18, 2026 00:00:00").getTime();
+setInterval(()=>{
+const now=new Date().getTime();
+const d=target-now;
+const days=Math.floor(d/(1000*60*60*24));
+const hrs=Math.floor((d%(1000*60*60*24))/(1000*60*60));
+const mins=Math.floor((d%(1000*60*60))/(1000*60));
+const secs=Math.floor((d%(1000*60))/1000);
+document.getElementById("countdown").innerHTML=`${days} Days ${hrs} Hours ${mins} Minutes ${secs} Seconds`;
+},1000);
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💖";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*6)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),10000);
+},300);
+</script>
+
+</body>
+</html>
